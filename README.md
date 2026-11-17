@@ -18,9 +18,13 @@ Created with ❤ by Ali Raza Khan.
 
 ### Install
 
-1. Run `MyDM-Setup.exe`. It installs for your user only and does not need administrator rights.
-2. Windows may show **"Windows protected your PC"**, because the installer is not code-signed yet.
-   Click **More info → Run anyway**.
+1. Run `MyDM-Setup.exe`. Windows may show **"Windows protected your PC"**, because the installer is
+   not code-signed yet. Click **More info → Run anyway**.
+2. Choose how to install:
+   - **Install for me only** (recommended): no administrator rights needed, and updates install
+     quietly in the background.
+   - **Install for all users**: installs into `C:\Program Files` for everyone on the PC. Needs
+     administrator rights, and Windows asks for them again when MyDM updates.
 3. Optional during setup:
    - **Install the browser extension permanently.** Your browser will then show "Managed by your
      organization"; that only refers to this extension.
