@@ -34,7 +34,7 @@ Created with ❤ by Ali Raza Khan.
 
 ### Updates
 
-MyDM checks for a new version once a day and asks before installing it. You can also use
+MyDM checks for a new version every hour while it runs and asks before installing it. You can also use
 **Help → Check for updates…**, or switch the daily check off in **Options → General**.
 Running downloads are paused during an update and can be resumed afterwards.
 
@@ -67,6 +67,12 @@ Running downloads are paused during an update and can be resumed afterwards.
 - **Clipboard monitor** and a system-tray icon; downloads keep running when the window is closed.
 
 ## What's new
+
+**0.6.0**
+- **A proper update window.** New versions are announced in a clear window that follows light/dark mode,
+  with what's new as a list, a link to the full notes, and *Update now*, *Later* (ask again tomorrow) or
+  *Skip this version*.
+- **Checks every hour** while MyDM is open, instead of only when it starts.
 
 **0.5.0**
 - **When all downloads finish:** *Downloads → When all downloads finish* can close MyDM, put the PC to
