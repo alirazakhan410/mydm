@@ -1,6 +1,7 @@
 # MyDM Download Manager
 
-A fast download manager for Windows, with browser integration, video downloads and torrents.
+A fast download manager for Windows, with browser integration, video downloads, torrents and a
+dark mode.
 
 Created with ❤ by Ali Raza Khan.
 
@@ -12,9 +13,10 @@ Created with ❤ by Ali Raza Khan.
 ### Requirements
 
 - Windows 10 or 11 (64-bit)
-- **.NET 8 Desktop Runtime** — [download it from Microsoft](https://dotnet.microsoft.com/download/dotnet/8.0)
-  (choose *.NET Desktop Runtime 8.0, Windows x64*). MyDM will not start without it.
 - Chrome, Edge or Brave, for the browser integration
+- MyDM needs the Microsoft **.NET 8 Desktop Runtime**. Setup installs it for you if it is missing
+  (it asks Windows for permission once). If that fails, get it from
+  [Microsoft](https://dotnet.microsoft.com/download/dotnet/8.0): *.NET Desktop Runtime 8.0, Windows x64*.
 
 ### Install
 
@@ -47,10 +49,38 @@ Running downloads are paused during an update and can be resumed afterwards.
   ratio, RSS feeds.
 - **Organised:** sorts files into Video / Music / Documents / Compressed / Programs folders, and
   can unpack zip, 7z and rar archives when they finish.
+- **No accidental duplicates:** if you already have a file, MyDM asks whether to open it or
+  download it again.
+- **Windows notifications** when downloads finish or fail; click one to open the file.
+- **Dark mode:** follows Windows, or choose light or dark in **Options → General → Theme**.
 - **Queue and scheduler:** run a set number of downloads at a time, within daily start/stop hours.
 - **Speed limit and proxy:** overall or per-download limit; HTTP and SOCKS proxies.
 - **Site grabber:** finds every file of a chosen type on a website.
 - **Clipboard monitor** and a system-tray icon; downloads keep running when the window is closed.
+
+## What's new
+
+**0.3.0**
+- **Dark mode.** Choose *Same as Windows*, *Light* or *Dark* in Options → General; it switches
+  instantly.
+- **Windows notifications** instead of a pop-up window when a download finishes, so your typing isn't
+  interrupted. When many finish together you get one notification, not dozens. Prefer the old
+  window? Options → General → *When a download finishes*.
+- **"You already have this file."** Before downloading something you already have, MyDM offers to
+  open it, download it again under a new name, or cancel.
+- **Extension icon.** The browser toolbar now shows MyDM's icon (reload the extension to see it).
+
+**0.2.2**
+- Setup lets you **install for yourself only or for all users** of the PC.
+- **More reliable updates**: fixed a problem that stopped some updates from downloading.
+- Many internal improvements and automatic checks, so new versions are less likely to break things.
+
+**0.2.1**
+- Setup now **installs the .NET runtime** if your PC doesn't have it, so MyDM starts everywhere.
+
+**0.2.0**
+- **Automatic updates**, a new **app icon**, and downloads from sites that create the file inside
+  the browser (for example some PDF and e-book sites).
 
 ## Problems or ideas?
 
