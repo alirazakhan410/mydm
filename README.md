@@ -40,7 +40,12 @@ Running downloads are paused during an update and can be resumed afterwards.
 
 ## Features
 
-- **Fast segmented downloads:** up to 32 connections per file, pause and resume, automatic retry.
+- **Fast segmented downloads:** up to 32 connections per file, pause and resume.
+- **Survives a bad connection:** retries by itself when the network drops or a server is busy, waits
+  for the network to come back, and carries on after the PC wakes from sleep. Keeps the PC awake
+  while downloading, and keeps partly downloaded files safe if the power goes.
+- **Batch download:** paste a list of links, or a pattern like `photo[001-100].jpg`; choose the folder
+  and how the files are named.
 - **Browser integration:** takes over downloads from Chrome, Edge and Brave, including files that
   pages generate in the browser; right-click → *Download with MyDM*; *Download all links*.
 - **Video downloads:** a *Download video* button on video pages, quality choice, HLS/DASH streams,
@@ -59,6 +64,24 @@ Running downloads are paused during an update and can be resumed afterwards.
 - **Clipboard monitor** and a system-tray icon; downloads keep running when the window is closed.
 
 ## What's new
+
+**0.4.0**
+- **Batch download.** *Tasks → Batch download…*: paste many links at once, load them from a text
+  file, or type a pattern like `photo[001-100].jpg` or `part-[a-e].rar` to get a whole numbered set.
+  You see how many links that makes before anything starts. Choose a folder and, if you like, a name
+  pattern such as `holiday-*.jpg`. Copying several links also opens it, and there is *Batch download
+  from clipboard*.
+- **Retries by itself.** When the Wi-Fi drops or a server is busy, a download now says *retrying in
+  15 s* and tries again, carrying on where it stopped. With no network at all it waits for it. You
+  choose how many tries in *Options → Connection*. *Downloads → Retry all failed* restarts every
+  failed download.
+- **No more stuck downloads after sleep.** MyDM keeps the PC awake while it downloads (switch it off in
+  *Options → General*), notices when the PC wakes up or the network comes back, and reconnects. A
+  connection that goes silent is replaced after 30 seconds.
+- **Safer after a power cut.** Partly downloaded files are written to disk before MyDM records its
+  progress, so a dead battery no longer leaves a broken file that looks complete.
+- **Fix:** a busy server at the moment a paused download resumed could make MyDM start the whole file
+  again as a second copy.
 
 **0.3.0**
 - **Dark mode.** Choose *Same as Windows*, *Light* or *Dark* in Options → General; it switches
