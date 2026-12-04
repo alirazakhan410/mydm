@@ -58,12 +58,25 @@ Running downloads are paused during an update and can be resumed afterwards.
   download it again.
 - **Windows notifications** when downloads finish or fail; click one to open the file.
 - **Dark mode:** follows Windows, or choose light or dark in **Options → General → Theme**.
-- **Queue and scheduler:** run a set number of downloads at a time, within daily start/stop hours.
+- **Queue and scheduler:** run a set number of downloads at a time, within daily start/stop hours, and
+  wake the PC from sleep to start them.
+- **When downloads finish:** close MyDM, sleep, hibernate or shut down the PC (with a warning you can
+  cancel).
 - **Speed limit and proxy:** overall or per-download limit; HTTP and SOCKS proxies.
 - **Site grabber:** finds every file of a chosen type on a website.
 - **Clipboard monitor** and a system-tray icon; downloads keep running when the window is closed.
 
 ## What's new
+
+**0.5.0**
+- **When all downloads finish:** *Downloads → When all downloads finish* can close MyDM, put the PC to
+  sleep, hibernate it or shut it down. You get 30 seconds' warning with a *Cancel* button, and it only
+  happens once.
+- **Wake up for the queue:** the scheduler can wake the PC from sleep at the start time (*Downloads →
+  Scheduler / Queue…*). Windows' "Allow wake timers" power setting must be on.
+- **Honest restarts:** if a server can't continue a broken download, MyDM now says it is starting over,
+  and no longer leaves half-finished copies like `file (1).zip` behind.
+- Your queue settings (how many at once, daily hours) are now remembered when MyDM restarts.
 
 **0.4.0**
 - **Batch download.** *Tasks → Batch download…*: paste many links at once, load them from a text
