@@ -68,6 +68,16 @@ Running downloads are paused during an update and can be resumed afterwards.
 
 ## What's new
 
+**0.8.0**
+- **A better extension popup.** It tells you when MyDM isn't installed or isn't responding, has *Open* and
+  *Folder* buttons for finished downloads, an *Open MyDM* button, and a box to paste a link.
+- **Real YouTube qualities.** The video button lists the resolutions the video actually has (up to 4K).
+- **Whole playlists.** On a YouTube playlist, download all of it — MyDM lets you pick the videos.
+- **Embedded videos** on other sites now get the *Download video* button too.
+- **"Never show on this site"** for the video button, remembered (undo it in the extension's Settings).
+- The popup, Settings page and video button follow **dark mode**, and the extension does far less work
+  on tabs without video.
+
 **0.7.0**
 - **You choose what MyDM takes over.** The browser extension has a *Settings* page: file types (programs,
   archives, video, music and documents by default — web pages and pictures stay with the browser), the
