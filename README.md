@@ -68,6 +68,10 @@ Running downloads are paused during an update and can be resumed afterwards.
 
 ## What's new
 
+**0.8.1**
+- **Cancel works at once for YouTube videos.** A video canceled in MyDM could keep downloading and finish
+  anyway; now it stops straight away, and the browser extension's popup no longer shows it as still downloading.
+
 **0.8.0**
 - **A better extension popup.** It tells you when MyDM isn't installed or isn't responding, has *Open* and
   *Folder* buttons for finished downloads, an *Open MyDM* button, and a box to paste a link.
