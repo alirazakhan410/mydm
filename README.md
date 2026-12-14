@@ -68,6 +68,17 @@ Running downloads are paused during an update and can be resumed afterwards.
 
 ## What's new
 
+**0.7.0**
+- **You choose what MyDM takes over.** The browser extension has a *Settings* page: file types (programs,
+  archives, video, music and documents by default — web pages and pictures stay with the browser), the
+  smallest file size, and sites to leave alone.
+- **On/off switch** in the extension's popup, and **Alt+click** a link to let the browser download that one.
+- **"Download with browser"** in MyDM's download window hands a download back to the browser, and a
+  download is never lost if MyDM isn't running.
+- **Private windows:** left to the browser by default; when allowed, MyDM uses that window's logins and
+  keeps no history of those downloads.
+- The video button's list no longer fills up with pieces of streaming videos.
+
 **0.6.0**
 - **A proper update window.** New versions are announced in a clear window that follows light/dark mode,
   with what's new as a list, a link to the full notes, and *Update now*, *Later* (ask again tomorrow) or
